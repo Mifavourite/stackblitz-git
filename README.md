@@ -1,3 +1,12 @@
-# stackblitz-git
+# Git & GitHub Fundamentals
+This project helps me learn version control.
 
-[Edit in StackBlitz next generation editor ⚡️](https://stackblitz.com/~/github.com/Mifavourite/stackblitz-git)
+## Run Locally
+1. Install dependencies  
+2. `npm start`  
+3. Open preview
+
+## Files
+- index.html: structure
+- style.css: styling
+- script.js: behavior
